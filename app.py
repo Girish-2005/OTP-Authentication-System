@@ -13,8 +13,8 @@ OTP_EXPIRY = 120
 
 def send_otp(email, otp):
 
-    sender = os.getenv("EMAIL")
-    password = os.getenv("PASSWORD")
+    sender = "girishkawale04@gmail.com"
+    password = "enfr axge xrfs gdpg"
 
     message = f"Subject: OTP Verification\n\nYour OTP is {otp}"
 
